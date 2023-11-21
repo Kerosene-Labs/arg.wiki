@@ -1,10 +1,10 @@
-# Add EAP to your Build File
+# Add EAP to your Build Configuration
 Getting started with Espresso Argument Parser is easy with modern build tools. Currently, EAP is not on Maven Repository or others. The only way to include the dependency in your project is by downloading the .jar from releases and adding it to your build file.
 
-## Gradle
+## Gradle Kotlin DSL
 1. Create a new directory, call it `libs`
 2. Place the `eap.jar` file in libs
-3. Under `dependencies`, add `implementation(files("libs/eap.jar"))` (or the Groovy DSL equivalent)
+3. In your `build.gradle.kts`, under `dependencies`, add `implementation(files("libs/eap.jar"))`
 4. Reload the Gradle project
 
 
@@ -23,7 +23,7 @@ CommandContainer commandContainer = new CommandContainer("hello", "My first comm
 ```
 
 # Define a `Command`
-Commands actually handle your business logic, and they are the lowest structures in the tree. In 
+Commands handle your business logic, and they are the lowest structures in the tree.
 ```java
 Command command = new Command("world", "This is my first command!") {
     @Override
