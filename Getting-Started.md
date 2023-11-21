@@ -31,5 +31,12 @@ Command command = new Command("world", "This is my first command!") {
         System.out.println("Hello world");
     }
 }
+// add the command to the aforementioned command container
 commandContainer.addCommand(command);
+```
+
+# Call the Parser
+Calling the parser will automatically determine what the user input and call the proper command `execute()` method, or throw an appropriate exception depending on what went wrong.
+```java
+espressoArgumentParser.parse(args) // <- args is a String[] from your main method
 ```
